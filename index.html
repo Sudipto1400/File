@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; font-src 'self' blob: data:; connect-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#0f6b5c">
+<title>ফাইল ঘর — ফাইল ম্যানেজার</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="top"></header>
+<main id="view"></main>
+<div id="selbar" hidden></div>
+<div id="mini" hidden></div>
+<nav id="tabs"></nav>
+<div id="layers"></div>
+<div id="toast" role="status"></div>
+<input type="file" id="pickFiles" multiple hidden>
+<input type="file" id="pickDir" webkitdirectory multiple hidden>
+<script type="module" src="app.js"></script>
+</body>
+</html>
